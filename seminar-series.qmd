@@ -59,7 +59,7 @@ recorded and made available on the seminar series website.
 <td>Michael Denhard (DWD)</td>
 <td>19 Nov 2026, 11:00-12:00 CET</td>
 <td><a href="#michael-denhard-dwd">Error amplification in the AICON MLWP model</a></td>
-<td>&ndash;</td>
+<td><a href="https://youtu.be/kEzAaLEOfK4">Recording</a> | <a href="https://cloud.denby.eu/s/iADyz3gHnSLgc4q/download">Slides (PDF)</a></td>
 </tr>
 <tr>
 <td>Francesco Pasquini (KNMI)</td>
@@ -113,6 +113,8 @@ This talk presents a process-based evaluation of the ML weather prediction model
 **Abstract:**
 
 The global machine learning model AICON at DWD runs operationally at 13km horizontal resolution with a model time step of 3h. Goecke et al. (2026) show that its pressure field forecasts are inferior to the ICON NWP reference. The reason is that AICON amplifies noise during iterative forecast inference, because there is no fine-tuning rollout training with longer forecast lead times. In the DA cycle, where background model forecasts provide a first guess for the next analysis, the autocorrelation property of the background dynamics also transports errors through time. AICON ranks these errors as predictable variance based on its 3h model training. This leads to a noise amplification property in the most strongly autocorrelated parameters like the pressure field. We explore the error growth in the AICON operational ML model with Singular Vectors and further analyze the autocorrelation properties of the ICON-DREAM and ERA5 re-analysis datasets. From these results we derive recommendations for a longer-range rollout training process.
+
+**Recording and slides:** [Watch the recording on YouTube](https://youtu.be/kEzAaLEOfK4) | [Download the slides (PDF)](https://cloud.denby.eu/s/iADyz3gHnSLgc4q/download)
 
 [Back to top](#top)
 
